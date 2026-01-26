@@ -5,7 +5,7 @@ exports.findAll = () =>{
     return users
 }
 
-exports.findById = (id) => user.find(u => u.id === id)
+exports.findById = (id) => users.find(u => u.id === id)
 
 exports.create = (data) =>{
     const user = { id: id++, ...data }
@@ -26,7 +26,7 @@ exports.update = (id, data) =>{
 }
 
 exports.remove = (id) =>{
-    const index = user.findIndex(u => u.id === id)
+    const index = users.findIndex(u => u.id === id)
     if(index === -1) return null
 
     users.splice(index, 1)
